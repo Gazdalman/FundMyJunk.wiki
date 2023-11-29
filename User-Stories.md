@@ -83,8 +83,26 @@
 
 ### Edit Funding
 
-* As a logged in user, I want to be able to change the amount I pledged to active projects by clicking the "Manage pledge" button on the product's page.
-  * When I'm on the `/projects/:id` page:
-    * I can click "Manage Pledge" to update the money I want to give to this random person.
+* As a logged in user, I want to be able to change the amount I pledged to active projects by clicking the "Change Pledge" button on the product's page.
+  * When I'm on the `/projects/:id/pledge` page:
+    * I can click "Change Pledge" to update the money I want to give to this random person.
       * So that I can correct my poor judgement after I've slept off my enthusiasm.
 
+### View Funding
+
+* As a logged in _or_ logged out user, I want to be able to see how much has already been pledged to projects on any page they appear.
+  * When I'm on `/projects`, `/projects/:id`, or `/user/:id/projects` pages:
+    * I can see how much has been pledged to a project and the percent that has been filled towards the project's goal.
+      * So that I can see how much closer everyone is to fulfilling their dreams than I am...
+
+* As a logged in user, I want to be able to see what I have pledged to a project by clicking the "Manage pledge" button on the product's page.
+  * When I'm on the `/projects/:id` page:
+    * I can click "Manage Pledge" to see how much I have given to this random person.
+      * So that I can bask in how much of a philanthropist I am.
+
+### Remove Funding
+
+* As a logged in user, I want to be able to remove all of the money I pledged to active projects by clicking the "Manage pledge" button on the product's page.
+  * When I'm on the `/projects/:id` page:
+    * I can click "Manage Pledge" to remove the money I want to give to this random person.
+      * So I can course correct when I realize I'm too broke to pledge
